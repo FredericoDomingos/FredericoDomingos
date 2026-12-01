@@ -19,6 +19,18 @@ Estou constantemente a explorar novas tecnologias, desenvolver ideias e transfor
 </p>
 
 ---
+---
+
+## Estatísticas GitHub
+
+<p align="center">
+  <img src="assets/overview.dark.svg" width="90%" alt="Visão geral GitHub">
+</p>
+
+<p align="center">
+  <img src="assets/languages.dark.svg" width="48%" alt="Linguagens">
+  <img src="assets/contributions.dark.svg" width="48%" alt="Contribuições">
+</p>
 
 
 ### Objetivo
