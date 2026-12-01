@@ -10,6 +10,15 @@ Estou constantemente a explorar novas tecnologias, desenvolver ideias e transfor
 - Web Development
 - Mobile App Development
 - UI/UX Design
+- ---
+
+## Tecnologias e ferramentas
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,php,mysql,dart,flutter,figma" />
+</p>
+
+---
 
 
 ### Objetivo
